@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>زياد | My CV</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            background: #f4f6f9;
+            font-family: Arial, sans-serif;
+        }
+
+        .cv-box {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0d6efd, #003b8b);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 6px solid white;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            color: #0d6efd;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .card-custom {
+            background: #fff;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+
+        ul {
+            padding-right: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .contact i {
+            margin-left: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="cv-box">
+
+            <!-- Header -->
+            <div class="header">
+
+                <!-- صورتك -->
+               <img src="profile.jpg">
+
+                <h1>زياد سعدون الرشيدي</h1>
+
+                <h4>Web Developer</h4>
+
+                <div class="contact mt-4">
+
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i>
+                        الرياض - السعودية
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-phone"></i>
+                        0508343113
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-envelope"></i>
+                        zeya61356@gmail.com
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Content -->
+            <div class="p-4">
+
+                <!-- Objective -->
+                <div class="card-custom">
+
+                    <h3 class="section-title">الهدف الوظيفي</h3>
+
+                    <p>
+                        مطور ويب مهتم بتطوير التطبيقات والويب باستخدام
+                        Flutter وHTML ولغات البرمجة Java وSQL،
+                        وأسعى لتطوير مهاراتي التقنية واكتساب
+                        خبرة عملية في بيئة احترافية.
+                    </p>
+
+                </div>
+
+                <!-- Education -->
+                <div class="card-custom">
+
+                    <h3 class="section-title">المؤهل التعليمي</h3>
+
+                    <p>
+                        دبلوم كلية الاتصالات والمعلومات بالرياض
+                        <br>
+                        تخصص برمجة وتطوير الويب
+                    </p>
+
+                </div>
+
+                <!-- Skills -->
+                <div class="card-custom">
+
+                    <h3 class="section-title">المهارات</h3>
+
+                    <div class="row">
+
+                        <div class="col-md-6">
+                            <ul>
+                                <li>Java</li>
+                                <li>SQL</li>
+                                <li>Flutter</li>
+                                <li>HTML</li>
+                            </ul>
+                        </div>
+
+                        <div class="col-md-6">
+                            <ul>
+                                <li>Cyber Security Basics</li>
+                                <li>AI Basics</li>
+                                <li>Cloud Computing</li>
+                                <li>Data Analysis</li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Experience -->
+                <div class="card-custom">
+
+                    <h3 class="section-title">الخبرات</h3>
+
+                    <h5>أخصائي تسويق</h5>
+
+                    <p>
+                        ورشة حلول الرحلة لخدمات السيارات
+                    </p>
+
+                    <p>
+                        مدة العمل: 6 أشهر
+                    </p>
+
+                </div>
+
+                <!-- Courses -->
+                <div class="card-custom">
+
+                    <h3 class="section-title">الدورات والشهادات</h3>
+
+                    <ul>
+                        <li>الأمن السيبراني - مسك</li>
+                        <li>الذكاء الاصطناعي - سدايا</li>
+                        <li>الحوسبة السحابية - مسك</li>
+                        <li>تحليل البيانات - مسك</li>
+                        <li>تخطيط المشاريع - مسك</li>
+                    </ul>
+
+                </div>
+
+                <!-- Languages -->
+                <div class="card-custom">
+
+                    <h3 class="section-title">اللغات</h3>
+
+                    <ul>
+                        <li>العربية: ممتاز</li>
+                        <li>الإنجليزية: مبتدئ</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
+
